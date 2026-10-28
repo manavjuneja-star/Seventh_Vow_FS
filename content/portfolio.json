@@ -346,64 +346,424 @@
     "description": "A journey across borders, a celebration close to their roots. Manvi & Sahej embraced the beauty of Sikh traditions with a heartfelt Anand Karaj in Chandigarh, making their wedding a homecoming to remember.",
     "photos": [
       {
-        "src": "/images/mandap.webp",
-        "alt": "Lakeside mandap",
-        "size": "lg"
+        "src": "/images/portfolio/manvi-sahej/01.webp",
+        "alt": "Manvi & Sahej, photo 1",
+        "size": "md",
+        "width": 1600,
+        "height": 2400
       },
       {
-        "src": "/images/vows.webp",
-        "alt": "Exchanging vows",
-        "size": "wide"
+        "src": "/images/portfolio/manvi-sahej/02.webp",
+        "alt": "Manvi & Sahej, photo 2",
+        "size": "md",
+        "width": 2400,
+        "height": 1600
       },
       {
-        "src": "/images/bouquet.webp",
-        "alt": "Bouquet study",
-        "size": "sm"
+        "src": "/images/portfolio/manvi-sahej/03.webp",
+        "alt": "Manvi & Sahej, photo 3",
+        "size": "md",
+        "width": 2400,
+        "height": 1600
       },
       {
-        "src": "/images/gazebo.webp",
-        "alt": "Ceremony gazebo",
-        "size": "sm"
+        "src": "/images/portfolio/manvi-sahej/04.webp",
+        "alt": "Manvi & Sahej, photo 4",
+        "size": "md",
+        "width": 2400,
+        "height": 1600
       },
       {
-        "src": "/images/cake.webp",
-        "alt": "Wedding cake",
-        "size": "md"
+        "src": "/images/portfolio/manvi-sahej/05.webp",
+        "alt": "Manvi & Sahej, photo 5",
+        "size": "md",
+        "width": 2400,
+        "height": 1600
       },
       {
-        "src": "/images/banquet.webp",
-        "alt": "Reception banquet",
-        "size": "tall"
+        "src": "/images/portfolio/manvi-sahej/06.webp",
+        "alt": "Manvi & Sahej, photo 6",
+        "size": "md",
+        "width": 1600,
+        "height": 2400
       },
       {
-        "src": "/images/vows.webp",
-        "alt": "A quiet moment",
-        "size": "sm"
+        "src": "/images/portfolio/manvi-sahej/07.webp",
+        "alt": "Manvi & Sahej, photo 7",
+        "size": "md",
+        "width": 2400,
+        "height": 1600
       },
       {
-        "src": "/images/mandap.webp",
-        "alt": "Mandap florals",
-        "size": "sm"
+        "src": "/images/portfolio/manvi-sahej/08.webp",
+        "alt": "Manvi & Sahej, photo 8",
+        "size": "md",
+        "width": 1600,
+        "height": 2400
       },
       {
-        "src": "/images/gazebo.webp",
-        "alt": "Golden hour at the gazebo",
-        "size": "wide"
+        "src": "/images/portfolio/manvi-sahej/09.webp",
+        "alt": "Manvi & Sahej, photo 9",
+        "size": "md",
+        "width": 2400,
+        "height": 1600
       },
       {
-        "src": "/images/bouquet.webp",
-        "alt": "Bridal details",
-        "size": "md"
+        "src": "/images/portfolio/manvi-sahej/10.webp",
+        "alt": "Manvi & Sahej, photo 10",
+        "size": "md",
+        "width": 1600,
+        "height": 2400
       },
       {
-        "src": "/images/banquet.webp",
-        "alt": "The long table, lit for dinner",
-        "size": "sm"
+        "src": "/images/portfolio/manvi-sahej/11.webp",
+        "alt": "Manvi & Sahej, photo 11",
+        "size": "md",
+        "width": 2400,
+        "height": 1600
       },
       {
-        "src": "/images/cake.webp",
-        "alt": "Cutting the cake",
-        "size": "sm"
+        "src": "/images/portfolio/manvi-sahej/12.webp",
+        "alt": "Manvi & Sahej, photo 12",
+        "size": "md",
+        "width": 1600,
+        "height": 2400
+      },
+      {
+        "src": "/images/portfolio/manvi-sahej/13.webp",
+        "alt": "Manvi & Sahej, photo 13",
+        "size": "md",
+        "width": 2400,
+        "height": 1600
+      },
+      {
+        "src": "/images/portfolio/manvi-sahej/14.webp",
+        "alt": "Manvi & Sahej, photo 14",
+        "size": "md",
+        "width": 1600,
+        "height": 2400
+      },
+      {
+        "src": "/images/portfolio/manvi-sahej/15.webp",
+        "alt": "Manvi & Sahej, photo 15",
+        "size": "md",
+        "width": 2400,
+        "height": 1600
+      },
+      {
+        "src": "/images/portfolio/manvi-sahej/16.webp",
+        "alt": "Manvi & Sahej, photo 16",
+        "size": "md",
+        "width": 2400,
+        "height": 1600
+      },
+      {
+        "src": "/images/portfolio/manvi-sahej/17.webp",
+        "alt": "Manvi & Sahej, photo 17",
+        "size": "md",
+        "width": 2400,
+        "height": 1600
+      },
+      {
+        "src": "/images/portfolio/manvi-sahej/18.webp",
+        "alt": "Manvi & Sahej, photo 18",
+        "size": "md",
+        "width": 2400,
+        "height": 1600
+      },
+      {
+        "src": "/images/portfolio/manvi-sahej/19.webp",
+        "alt": "Manvi & Sahej, photo 19",
+        "size": "md",
+        "width": 2400,
+        "height": 1600
+      },
+      {
+        "src": "/images/portfolio/manvi-sahej/20.webp",
+        "alt": "Manvi & Sahej, photo 20",
+        "size": "md",
+        "width": 1600,
+        "height": 2400
+      },
+      {
+        "src": "/images/portfolio/manvi-sahej/21.webp",
+        "alt": "Manvi & Sahej, photo 21",
+        "size": "md",
+        "width": 1600,
+        "height": 2400
+      },
+      {
+        "src": "/images/portfolio/manvi-sahej/22.webp",
+        "alt": "Manvi & Sahej, photo 22",
+        "size": "md",
+        "width": 2400,
+        "height": 1600
+      },
+      {
+        "src": "/images/portfolio/manvi-sahej/23.webp",
+        "alt": "Manvi & Sahej, photo 23",
+        "size": "md",
+        "width": 2400,
+        "height": 1600
+      },
+      {
+        "src": "/images/portfolio/manvi-sahej/24.webp",
+        "alt": "Manvi & Sahej, photo 24",
+        "size": "md",
+        "width": 1600,
+        "height": 2400
+      },
+      {
+        "src": "/images/portfolio/manvi-sahej/25.webp",
+        "alt": "Manvi & Sahej, photo 25",
+        "size": "md",
+        "width": 1600,
+        "height": 2400
+      },
+      {
+        "src": "/images/portfolio/manvi-sahej/26.webp",
+        "alt": "Manvi & Sahej, photo 26",
+        "size": "md",
+        "width": 1600,
+        "height": 2400
+      },
+      {
+        "src": "/images/portfolio/manvi-sahej/27.webp",
+        "alt": "Manvi & Sahej, photo 27",
+        "size": "md",
+        "width": 1600,
+        "height": 2400
+      },
+      {
+        "src": "/images/portfolio/manvi-sahej/28.webp",
+        "alt": "Manvi & Sahej, photo 28",
+        "size": "md",
+        "width": 1600,
+        "height": 2400
+      },
+      {
+        "src": "/images/portfolio/manvi-sahej/29.webp",
+        "alt": "Manvi & Sahej, photo 29",
+        "size": "md",
+        "width": 1600,
+        "height": 2400
+      },
+      {
+        "src": "/images/portfolio/manvi-sahej/30.webp",
+        "alt": "Manvi & Sahej, photo 30",
+        "size": "md",
+        "width": 1600,
+        "height": 2400
+      },
+      {
+        "src": "/images/portfolio/manvi-sahej/31.webp",
+        "alt": "Manvi & Sahej, photo 31",
+        "size": "md",
+        "width": 1600,
+        "height": 2400
+      },
+      {
+        "src": "/images/portfolio/manvi-sahej/32.webp",
+        "alt": "Manvi & Sahej, photo 32",
+        "size": "md",
+        "width": 1600,
+        "height": 2400
+      },
+      {
+        "src": "/images/portfolio/manvi-sahej/33.webp",
+        "alt": "Manvi & Sahej, photo 33",
+        "size": "md",
+        "width": 1600,
+        "height": 2400
+      },
+      {
+        "src": "/images/portfolio/manvi-sahej/34.webp",
+        "alt": "Manvi & Sahej, photo 34",
+        "size": "md",
+        "width": 1600,
+        "height": 2400
+      },
+      {
+        "src": "/images/portfolio/manvi-sahej/35.webp",
+        "alt": "Manvi & Sahej, photo 35",
+        "size": "md",
+        "width": 1600,
+        "height": 2400
+      },
+      {
+        "src": "/images/portfolio/manvi-sahej/36.webp",
+        "alt": "Manvi & Sahej, photo 36",
+        "size": "md",
+        "width": 2400,
+        "height": 1601
+      },
+      {
+        "src": "/images/portfolio/manvi-sahej/37.webp",
+        "alt": "Manvi & Sahej, photo 37",
+        "size": "md",
+        "width": 2400,
+        "height": 1601
+      },
+      {
+        "src": "/images/portfolio/manvi-sahej/38.webp",
+        "alt": "Manvi & Sahej, photo 38",
+        "size": "md",
+        "width": 2400,
+        "height": 1601
+      },
+      {
+        "src": "/images/portfolio/manvi-sahej/39.webp",
+        "alt": "Manvi & Sahej, photo 39",
+        "size": "md",
+        "width": 1601,
+        "height": 2400
+      },
+      {
+        "src": "/images/portfolio/manvi-sahej/40.webp",
+        "alt": "Manvi & Sahej, photo 40",
+        "size": "md",
+        "width": 1601,
+        "height": 2400
+      },
+      {
+        "src": "/images/portfolio/manvi-sahej/41.webp",
+        "alt": "Manvi & Sahej, photo 41",
+        "size": "md",
+        "width": 2400,
+        "height": 1601
+      },
+      {
+        "src": "/images/portfolio/manvi-sahej/42.webp",
+        "alt": "Manvi & Sahej, photo 42",
+        "size": "md",
+        "width": 1601,
+        "height": 2400
+      },
+      {
+        "src": "/images/portfolio/manvi-sahej/43.webp",
+        "alt": "Manvi & Sahej, photo 43",
+        "size": "md",
+        "width": 2400,
+        "height": 1601
+      },
+      {
+        "src": "/images/portfolio/manvi-sahej/44.webp",
+        "alt": "Manvi & Sahej, photo 44",
+        "size": "md",
+        "width": 2400,
+        "height": 1601
+      },
+      {
+        "src": "/images/portfolio/manvi-sahej/45.webp",
+        "alt": "Manvi & Sahej, photo 45",
+        "size": "md",
+        "width": 2400,
+        "height": 1601
+      },
+      {
+        "src": "/images/portfolio/manvi-sahej/46.webp",
+        "alt": "Manvi & Sahej, photo 46",
+        "size": "md",
+        "width": 2400,
+        "height": 1601
+      },
+      {
+        "src": "/images/portfolio/manvi-sahej/47.webp",
+        "alt": "Manvi & Sahej, photo 47",
+        "size": "md",
+        "width": 2400,
+        "height": 1601
+      },
+      {
+        "src": "/images/portfolio/manvi-sahej/48.webp",
+        "alt": "Manvi & Sahej, photo 48",
+        "size": "md",
+        "width": 1601,
+        "height": 2400
+      },
+      {
+        "src": "/images/portfolio/manvi-sahej/49.webp",
+        "alt": "Manvi & Sahej, photo 49",
+        "size": "md",
+        "width": 2400,
+        "height": 1601
+      },
+      {
+        "src": "/images/portfolio/manvi-sahej/50.webp",
+        "alt": "Manvi & Sahej, photo 50",
+        "size": "md",
+        "width": 2400,
+        "height": 1601
+      },
+      {
+        "src": "/images/portfolio/manvi-sahej/51.webp",
+        "alt": "Manvi & Sahej, photo 51",
+        "size": "md",
+        "width": 2400,
+        "height": 1601
+      },
+      {
+        "src": "/images/portfolio/manvi-sahej/52.webp",
+        "alt": "Manvi & Sahej, photo 52",
+        "size": "md",
+        "width": 2400,
+        "height": 1601
+      },
+      {
+        "src": "/images/portfolio/manvi-sahej/53.webp",
+        "alt": "Manvi & Sahej, photo 53",
+        "size": "md",
+        "width": 2400,
+        "height": 1601
+      },
+      {
+        "src": "/images/portfolio/manvi-sahej/54.webp",
+        "alt": "Manvi & Sahej, photo 54",
+        "size": "md",
+        "width": 1601,
+        "height": 2400
+      },
+      {
+        "src": "/images/portfolio/manvi-sahej/55.webp",
+        "alt": "Manvi & Sahej, photo 55",
+        "size": "md",
+        "width": 2400,
+        "height": 1601
+      },
+      {
+        "src": "/images/portfolio/manvi-sahej/56.webp",
+        "alt": "Manvi & Sahej, photo 56",
+        "size": "md",
+        "width": 2400,
+        "height": 1601
+      },
+      {
+        "src": "/images/portfolio/manvi-sahej/57.webp",
+        "alt": "Manvi & Sahej, photo 57",
+        "size": "md",
+        "width": 2400,
+        "height": 1601
+      },
+      {
+        "src": "/images/portfolio/manvi-sahej/58.webp",
+        "alt": "Manvi & Sahej, photo 58",
+        "size": "md",
+        "width": 1601,
+        "height": 2400
+      },
+      {
+        "src": "/images/portfolio/manvi-sahej/59.webp",
+        "alt": "Manvi & Sahej, photo 59",
+        "size": "md",
+        "width": 1601,
+        "height": 2400
+      },
+      {
+        "src": "/images/portfolio/manvi-sahej/60.webp",
+        "alt": "Manvi & Sahej, photo 60",
+        "size": "md",
+        "width": 1601,
+        "height": 2400
       }
     ]
   },

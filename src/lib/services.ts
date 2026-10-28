@@ -12,6 +12,8 @@ export type Offering = {
   tagline: string;
   blurb: string;
   image: string;
+  /** Optional CSS object-position for the photo, e.g. "100% 50%" (higher first number moves the photo left). */
+  imagePosition?: string;
 };
 
 export const SERVICES: Offering[] = [
@@ -21,7 +23,8 @@ export const SERVICES: Offering[] = [
     tagline: "Your vision stays yours. The complexity becomes ours.",
     blurb:
       "We build the structure behind your celebration, managing budgets, timelines, venues, vendors, schedules and the countless decisions that keep everything moving. You remain involved where it matters, while we take responsibility for making the pieces work together.",
-    image: "/images/banquet.webp",
+    image: "/images/services/service-1.webp",
+    imagePosition: "66% 50%",
   },
   {
     slug: "concept-experience-curation",
@@ -29,7 +32,7 @@ export const SERVICES: Offering[] = [
     tagline: "A celebration should feel like you before it looks like you.",
     blurb:
       "We begin with your story, personality and the experience you want your guests to have. From the overall celebration concept to the details that shape each event, we develop ideas that feel personal, purposeful and considered, crafted exclusively around you.",
-    image: "/images/mandap.webp",
+    image: "/images/services/service-2.webp",
   },
   {
     slug: "event-design-styling",
@@ -37,7 +40,7 @@ export const SERVICES: Offering[] = [
     tagline: "Every element belongs to the same story.",
     blurb:
       "From mandaps and florals to tablescapes, lighting, stationery and styling, we create a visual language for each celebration. Every element is considered in relation to the space, the occasion and the experience, creating environments that feel cohesive rather than assembled.",
-    image: "/images/bouquet.webp",
+    image: "/images/services/service-3.webp",
   },
   {
     slug: "guest-hospitality-experience",
@@ -45,7 +48,7 @@ export const SERVICES: Offering[] = [
     tagline: "The celebration begins the moment your guests arrive.",
     blurb:
       "We look after the journey around the wedding, from invitations, RSVP management and travel to accommodation, airport transfers, rooming, welcomes and on-ground assistance. Every interaction is planned to make your guests feel expected, comfortable and genuinely looked after.",
-    image: "/images/gazebo.webp",
+    image: "/images/services/service-4.webp",
   },
   {
     slug: "event-management-execution",
@@ -53,7 +56,7 @@ export const SERVICES: Offering[] = [
     tagline: "When the day arrives, every detail needs to know its place.",
     blurb:
       "Our on-ground team manages schedules, rehearsals, guest movement, vendor coordination, production, transitions and last-minute changes in real time. The work happens around you, allowing you to be present in the celebration rather than managing what happens next.",
-    image: "/images/vows.webp",
+    image: "/images/services/service-5.webp",
   },
   {
     slug: "vendor-curation-management",
@@ -61,7 +64,7 @@ export const SERVICES: Offering[] = [
     tagline: "The right celebration starts with the right people.",
     blurb:
       "We curate and manage the specialists behind your wedding, from décor and catering to photography, production and florals. Every partner is briefed around your vision, coordinated throughout the planning process and managed as part of one larger team.",
-    image: "/images/cake.webp",
+    image: "/images/services/service-6.webp",
   },
   {
     slug: "entertainment-artist-management",
@@ -69,7 +72,7 @@ export const SERVICES: Offering[] = [
     tagline: "Entertainment should belong to the celebration, not interrupt it.",
     blurb:
       "We curate artists, musicians, DJs, performers and hosts based on your audience, setting and the energy you want to create. From artist selection and negotiations to schedules, technical requirements and on-ground coordination, we manage the details behind every performance.",
-    image: "/images/banquet.webp",
+    image: "/images/services/service-7.webp",
   },
 ];
 

@@ -30,7 +30,7 @@ export function ServiceRow({
         <div className={styles.frame} aria-hidden="true" />
         <div className={styles.media}>
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src={offering.image} alt="" />
+          <img src={offering.image} alt="" style={{ objectPosition: offering.imagePosition }} />
         </div>
       </div>
       <div className={styles.text}>
