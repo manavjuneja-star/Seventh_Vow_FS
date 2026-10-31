@@ -181,3 +181,8 @@
 
 /* local keyframes (CSS Modules scopes animation names to the file) */
 @keyframes driftSlow{0%{transform:translate(0,0) rotate(0deg);}100%{transform:translate(-18px,18px) rotate(-10deg);}}
+
+/* Room for the live feed, so the page does not jump when it loads. */
+.widget {
+  min-height: 320px;
+}

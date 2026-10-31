@@ -38,9 +38,13 @@ const SERVICES: Service[] = [
     num: "III",
     title: "Hospitality & Guest Management",
     body: "Travel, stay, and welcome experiences that make every guest feel expected.",
-    images: ["/images/services/hospitality-1.webp", "/images/services/service-4.webp"],
-    positions: ["50% 50%", "58% 50%"],
-    matted: [1],
+    images: [
+      "/images/services/hospitality-1.webp",
+      "/images/services/service-4.webp",
+      "/images/services/hospitality-3.webp",
+    ],
+    positions: ["50% 50%", "58% 50%", "55% 50%"],
+    matted: [1, 2],
   },
 ];
 

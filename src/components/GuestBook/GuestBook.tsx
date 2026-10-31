@@ -6,36 +6,36 @@ const REVIEWS: Review[] = [
   {
     quote:
       "They didn't just plan our wedding. They translated who we are into a place, a feeling, a weekend our families still talk about.",
-    name: "Meher & Dev",
-    meta: "Couple / Goa",
+    name: "Hitesha & Aditya",
+    meta: "Couple / Jodhpur",
   },
   {
     quote:
       "We handed over a folder of half-ideas and got back a weekend that felt like it had always existed.",
-    name: "Ira & Rohan",
-    meta: "Couple / Jaisalmer",
+    name: "Alin & Rubal",
+    meta: "Couple / Manesar",
   },
   {
     quote:
-      "Four hundred guests, three cities, one timeline. Nothing slipped, and nobody saw the work.",
-    name: "Naina & Arjun",
-    meta: "Couple / Tuscany",
+      "We wanted a wedding that felt like us, just dressed up. The Sangeet had everyone on the dance floor, and we still smile every time we think of it.",
+    name: "Pooja & Kshitiz",
+    meta: "Couple / Delhi",
   },
   {
     quote:
       "I flew in for two days and never once had to ask where to be. Somebody had already thought of it.",
     name: "Sana Kapadia",
-    meta: "Guest / Goa",
+    meta: "Guest / Jodhpur",
   },
   {
     quote:
-      "They said no to us twice. Both times they were right, and the day was better for it.",
-    name: "Aranya & Kabir",
-    meta: "Couple / Udaipur",
+      "A wedding that felt like coming home. We laughed through every ritual, danced through every night, and our families are still talking about it.",
+    name: "Manvi & Sahej",
+    meta: "Couple / Chandigarh",
   },
   {
     quote:
-      "My daughter cried at the mandap. So did I, at the flowers, if I am honest.",
+      "My daughter glowed at the mandap, and I may have teared up at the flowers too. Every moment was warm, joyful and so beautifully looked after.",
     name: "Rekha Menon",
     meta: "Mother of the bride",
   },
@@ -43,7 +43,7 @@ const REVIEWS: Review[] = [
     quote:
       "The music, the light, the food all arrived in the same mood. That is rarer than it sounds.",
     name: "Dev Mathur",
-    meta: "Guest / Goa",
+    meta: "Guest / Delhi",
   },
 ];
 
